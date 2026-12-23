@@ -1,0 +1,10 @@
+/target
+**/*.exe
+**/*.pdb
+keydemo.txt
+keydemo.err
+server/received/
+server/.venv/
+__pycache__/
+*.pyc
+.venv/
