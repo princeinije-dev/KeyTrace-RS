@@ -1,4 +1,4 @@
-# KeyDemo — Windows Keyboard Hook (Rust Security Lab)
+# KeyDemo — Windows Keyboard Hook (Built with Rust)
 
 ## 1. About the Project
 
@@ -305,7 +305,7 @@ The project should be studied in an isolated lab environment.
 
 ## License
 
-Copyright (c) 2026 [Your GitHub Username]
+Copyright (c) 2026 [princeinije-dev]
 
 All Rights Reserved.
 
